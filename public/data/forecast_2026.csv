@@ -1,0 +1,85 @@
+﻿year,month,month_name,forecast,lower,upper,commodity,model
+2026,1,Januari,13683.48,13149.12,14217.84,Beras Medium,SARIMA
+2026,2,Februari,13750.48,13216.12,14284.84,Beras Medium,SARIMA
+2026,3,Maret,13833.48,13299.12,14367.84,Beras Medium,SARIMA
+2026,4,April,13852.48,13318.12,14386.84,Beras Medium,SARIMA
+2026,5,Mei,13899.48,13365.12,14433.84,Beras Medium,SARIMA
+2026,6,Juni,14133.48,13599.12,14667.84,Beras Medium,SARIMA
+2026,7,Juli,14438.48,13904.12,14972.84,Beras Medium,SARIMA
+2026,8,Agustus,14491.48,13957.12,15025.84,Beras Medium,SARIMA
+2026,9,September,14082.48,13548.12,14616.84,Beras Medium,SARIMA
+2026,10,Oktober,13960.48,13426.12,14494.84,Beras Medium,SARIMA
+2026,11,November,13701.48,13167.12,14235.84,Beras Medium,SARIMA
+2026,12,Desember,13677.48,13143.12,14211.84,Beras Medium,SARIMA
+2026,1,Januari,15539.99,15078.12,16001.87,Beras Premium,Exponential Smoothing
+2026,2,Februari,15683.01,15221.13,16144.89,Beras Premium,Exponential Smoothing
+2026,3,Maret,15724.55,15262.67,16186.43,Beras Premium,Exponential Smoothing
+2026,4,April,15532.44,15070.56,15994.32,Beras Premium,Exponential Smoothing
+2026,5,Mei,15302.24,14840.36,15764.12,Beras Premium,Exponential Smoothing
+2026,6,Juni,15154.3,14692.42,15616.18,Beras Premium,Exponential Smoothing
+2026,7,Juli,15101.07,14639.19,15562.95,Beras Premium,Exponential Smoothing
+2026,8,Agustus,15059.33,14597.45,15521.2,Beras Premium,Exponential Smoothing
+2026,9,September,15141.81,14679.93,15603.69,Beras Premium,Exponential Smoothing
+2026,10,Oktober,15192.98,14731.1,15654.86,Beras Premium,Exponential Smoothing
+2026,11,November,15068.41,14606.53,15530.29,Beras Premium,Exponential Smoothing
+2026,12,Desember,15034.08,14572.2,15495.96,Beras Premium,Exponential Smoothing
+2026,1,Januari,31570.99,30008.25,33133.73,Telur Ayam Ras,Exponential Smoothing
+2026,2,Februari,30550.44,28987.7,32113.18,Telur Ayam Ras,Exponential Smoothing
+2026,3,Maret,31246.6,29683.86,32809.34,Telur Ayam Ras,Exponential Smoothing
+2026,4,April,31214.84,29652.1,32777.58,Telur Ayam Ras,Exponential Smoothing
+2026,5,Mei,31624.28,30061.54,33187.02,Telur Ayam Ras,Exponential Smoothing
+2026,6,Juni,31768.21,30205.47,33330.96,Telur Ayam Ras,Exponential Smoothing
+2026,7,Juli,31654.96,30092.21,33217.7,Telur Ayam Ras,Exponential Smoothing
+2026,8,Agustus,31431.6,29868.85,32994.34,Telur Ayam Ras,Exponential Smoothing
+2026,9,September,30675.22,29112.48,32237.96,Telur Ayam Ras,Exponential Smoothing
+2026,10,Oktober,29929.55,28366.81,31492.29,Telur Ayam Ras,Exponential Smoothing
+2026,11,November,30231.9,28669.16,31794.64,Telur Ayam Ras,Exponential Smoothing
+2026,12,Desember,31391.36,29828.61,32954.1,Telur Ayam Ras,Exponential Smoothing
+2026,1,Januari,37495.0,33209.51,41780.49,Daging Ayam Ras,Seasonal Naive
+2026,2,Februari,35981.0,31695.51,40266.49,Daging Ayam Ras,Seasonal Naive
+2026,3,Maret,36400.0,32114.51,40685.49,Daging Ayam Ras,Seasonal Naive
+2026,4,April,35420.0,31134.51,39705.49,Daging Ayam Ras,Seasonal Naive
+2026,5,Mei,34814.0,30528.51,39099.49,Daging Ayam Ras,Seasonal Naive
+2026,6,Juni,35034.0,30748.51,39319.49,Daging Ayam Ras,Seasonal Naive
+2026,7,Juli,35391.0,31105.51,39676.49,Daging Ayam Ras,Seasonal Naive
+2026,8,Agustus,35404.0,31118.51,39689.49,Daging Ayam Ras,Seasonal Naive
+2026,9,September,37569.0,33283.51,41854.49,Daging Ayam Ras,Seasonal Naive
+2026,10,Oktober,38037.0,33751.51,42322.49,Daging Ayam Ras,Seasonal Naive
+2026,11,November,37628.0,33342.51,41913.49,Daging Ayam Ras,Seasonal Naive
+2026,12,Desember,39810.0,35524.51,44095.49,Daging Ayam Ras,Seasonal Naive
+2026,1,Januari,42525.0,36739.54,48310.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,2,Februari,42696.0,36910.54,48481.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,3,Maret,43839.0,38053.54,49624.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,4,April,44750.0,38964.54,50535.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,5,Mei,42519.0,36733.54,48304.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,6,Juni,39909.0,34123.54,45694.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,7,Juli,39075.0,33289.54,44860.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,8,Agustus,38386.0,32600.54,44171.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,9,September,37607.0,31821.54,43392.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,10,Oktober,37132.0,31346.54,42917.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,11,November,36829.0,31043.54,42614.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,12,Desember,37823.0,32037.54,43608.46,Bawang Putih (Bonggol),Seasonal Naive
+2026,1,Januari,22006.51,20787.21,23225.81,Minyak Goreng Kemasan,SARIMA
+2026,2,Februari,22408.7,21189.4,23628.0,Minyak Goreng Kemasan,SARIMA
+2026,3,Maret,22575.35,21356.05,23794.66,Minyak Goreng Kemasan,SARIMA
+2026,4,April,22635.15,21415.85,23854.45,Minyak Goreng Kemasan,SARIMA
+2026,5,Mei,22732.99,21513.69,23952.29,Minyak Goreng Kemasan,SARIMA
+2026,6,Juni,22766.12,21546.82,23985.42,Minyak Goreng Kemasan,SARIMA
+2026,7,Juli,22774.79,21555.48,23994.09,Minyak Goreng Kemasan,SARIMA
+2026,8,Agustus,22811.16,21591.86,24030.46,Minyak Goreng Kemasan,SARIMA
+2026,9,September,22851.87,21632.57,24071.17,Minyak Goreng Kemasan,SARIMA
+2026,10,Oktober,22885.74,21666.44,24105.04,Minyak Goreng Kemasan,SARIMA
+2026,11,November,22868.67,21649.37,24087.97,Minyak Goreng Kemasan,SARIMA
+2026,12,Desember,22886.64,21667.34,24105.95,Minyak Goreng Kemasan,SARIMA
+2026,1,Januari,18102.71,17872.5,18332.91,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,2,Februari,18209.93,17979.73,18440.14,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,3,Maret,18270.08,18039.87,18500.28,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,4,April,18343.46,18113.25,18573.66,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,5,Mei,18332.81,18102.61,18563.01,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,6,Juni,18158.56,17928.35,18388.76,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,7,Juli,17952.81,17722.61,18183.02,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,8,Agustus,17823.62,17593.42,18053.83,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,9,September,17728.74,17498.53,17958.94,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,10,Oktober,17799.39,17569.18,18029.59,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,11,November,17959.39,17729.19,18189.6,Gula Pasir Lokal/Curah,Exponential Smoothing
+2026,12,Desember,18044.17,17813.97,18274.38,Gula Pasir Lokal/Curah,Exponential Smoothing

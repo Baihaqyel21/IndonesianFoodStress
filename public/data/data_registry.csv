@@ -1,0 +1,14 @@
+﻿dataset,period,coverage,role,placement,included_in_index,missing_policy
+Harga pangan konsumen provinsi,2025 bulanan,"38 provinsi, 10 komoditas inti",Input indeks dan eksplorasi,Stabilitas harga,True,"KNN per komoditas, hanya jika akurasi validasi minimal 90%"
+Produksi padi dan populasi,2025,38 provinsi,Input indeks,Produksi padi per kapita pada pilar ketersediaan,True,Tidak ada nilai penting yang hilang
+Kemiskinan dan pengeluaran makanan,2025,38 provinsi,Input indeks,Pilar akses dan keterjangkauan,True,Tidak ada nilai penting yang hilang
+Konsumsi energi dan protein,2025,38 provinsi,Input indeks,Pilar pemanfaatan,True,Tidak ada nilai penting yang hilang
+IKP,2025,38 provinsi,Benchmark eksternal,"Validasi, tidak masuk formula",False,Lengkap
+SKPG,2025 bulanan,38 provinsi,Benchmark peringatan dini,Tab Sinyal,False,Lengkap setelah standardisasi nama wilayah
+PoU dan jumlah penduduk undernourished,2025,38 provinsi,Outcome validation,Tab Sinyal dan profil provinsi,False,Lengkap; jumlah penduduk adalah turunan PoU x populasi
+Skor PPH,2025,38 provinsi,Validasi kualitas konsumsi,Tab Sinyal,False,Lengkap
+Konsumsi menurut kelompok pangan,2025,"38 provinsi, 8 kelompok",Diagnostik pola konsumsi,Tab Sinyal,False,Agregat kelompok lengkap; baris rinci kosong tidak digunakan
+Harga pangan produsen,2025 bulanan,25 provinsi pada sumber,Diagnostik rantai harga,Tab Sinyal,False,KNN hanya untuk bulan hilang dan model minimal 90%; provinsi di luar cakupan tidak diestimasi
+Fasilitasi distribusi pangan,Februari sampai Desember 2025,7 provinsi asal dan 10 provinsi tujuan,Catatan intervensi distribusi,Tab Sinyal,False,"Cakupan program, bukan sensus nasional"
+Risiko sosial ekonomi dan kewilayahan,Data 2024,38 provinsi,Diagnostik kerentanan struktural,Tab Sinyal,False,Lengkap; kemiskinan tidak digunakan ulang
+Batas administrasi BIG,Batas 38 provinsi,Indonesia,Visualisasi spasial,Peta,False,Lengkap

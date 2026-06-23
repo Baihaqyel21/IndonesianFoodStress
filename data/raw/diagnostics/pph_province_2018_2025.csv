@@ -1,0 +1,281 @@
+No,Kode Provinsi,Nama Provinsi,Tahun,Skor PPH
+1,11,Aceh,2018,72.7
+2,12,Sumatera Utara,2018,84.8
+3,13,Sumatera Barat,2018,81.2
+4,14,Riau,2018,83.5
+5,15,Jambi,2018,85.3
+6,16,Sumatera Selatan,2018,86.9
+7,17,Bengkulu,2018,83.0
+8,18,Lampung,2018,82.7
+9,19,Kepulauan Bangka Belitung,2018,81.5
+10,21,Kepulauan Riau,2018,83.3
+11,31,DKI Jakarta,2018,89.1
+12,32,Jawa Barat,2018,86.6
+13,33,Jawa Tengah,2018,90.6
+14,34,DI Yogyakarta,2018,95.1
+15,35,Jawa Timur,2018,89.5
+16,36,Banten,2018,87.1
+17,51,Bali,2018,90.9
+18,52,Nusa Tenggara Barat,2018,86.8
+19,53,Nusa Tenggara Timur,2018,69.0
+20,61,Kalimantan Barat,2018,74.8
+21,62,Kalimantan Tengah,2018,83.4
+22,63,Kalimantan Selatan,2018,83.8
+23,64,Kalimantan Timur,2018,83.3
+24,65,Kalimantan Utara,2018,79.9
+25,71,Sulawesi Utara,2018,84.4
+26,72,Sulawesi Tengah,2018,80.0
+27,73,Sulawesi Selatan,2018,84.0
+28,74,Sulawesi Tenggara,2018,81.3
+29,75,Gorontalo,2018,76.7
+30,76,Sulawesi Barat,2018,79.9
+31,81,Maluku,2018,70.9
+32,82,Maluku Utara,2018,76.2
+33,91,Papua Barat,2018,81.0
+34,94,Papua,2018,64.3
+35,11,Aceh,2019,72.4
+36,12,Sumatera Utara,2019,86.1
+37,13,Sumatera Barat,2019,81.4
+38,14,Riau,2019,84.0
+39,15,Jambi,2019,84.6
+40,16,Sumatera Selatan,2019,84.3
+41,17,Bengkulu,2019,84.4
+42,18,Lampung,2019,80.1
+43,19,Kepulauan Bangka Belitung,2019,86.9
+44,21,Kepulauan Riau,2019,83.8
+45,31,DKI Jakarta,2019,88.2
+46,32,Jawa Barat,2019,86.1
+47,33,Jawa Tengah,2019,88.4
+48,34,DI Yogyakarta,2019,94.4
+49,35,Jawa Timur,2019,88.4
+50,36,Banten,2019,86.2
+51,51,Bali,2019,89.1
+52,52,Nusa Tenggara Barat,2019,94.2
+53,53,Nusa Tenggara Timur,2019,69.2
+54,61,Kalimantan Barat,2019,76.3
+55,62,Kalimantan Tengah,2019,83.7
+56,63,Kalimantan Selatan,2019,84.9
+57,64,Kalimantan Timur,2019,85.8
+58,65,Kalimantan Utara,2019,81.1
+59,71,Sulawesi Utara,2019,85.3
+60,72,Sulawesi Tengah,2019,82.2
+61,73,Sulawesi Selatan,2019,83.4
+62,74,Sulawesi Tenggara,2019,84.8
+63,75,Gorontalo,2019,80.5
+64,76,Sulawesi Barat,2019,78.8
+65,81,Maluku,2019,71.1
+66,82,Maluku Utara,2019,76.7
+67,91,Papua Barat,2019,65.9
+68,94,Papua,2019,80.8
+69,11,Aceh,2020,74.8
+70,12,Sumatera Utara,2020,85.3
+71,13,Sumatera Barat,2020,83.8
+72,14,Riau,2020,84.4
+73,15,Jambi,2020,85.4
+74,16,Sumatera Selatan,2020,87.3
+75,17,Bengkulu,2020,86.1
+76,18,Lampung,2020,84.5
+77,19,Kepulauan Bangka Belitung,2020,85.3
+78,21,Kepulauan Riau,2020,83.4
+79,31,DKI Jakarta,2020,86.3
+80,32,Jawa Barat,2020,84.8
+81,33,Jawa Tengah,2020,88.0
+82,34,DI Yogyakarta,2020,94.3
+83,35,Jawa Timur,2020,87.0
+84,36,Banten,2020,85.4
+85,51,Bali,2020,91.6
+86,52,Nusa Tenggara Barat,2020,91.3
+87,53,Nusa Tenggara Timur,2020,67.9
+88,61,Kalimantan Barat,2020,76.4
+89,62,Kalimantan Tengah,2020,84.6
+90,63,Kalimantan Selatan,2020,84.5
+91,64,Kalimantan Timur,2020,86.7
+92,65,Kalimantan Utara,2020,80.5
+93,71,Sulawesi Utara,2020,86.0
+94,72,Sulawesi Tengah,2020,81.6
+95,73,Sulawesi Selatan,2020,80.2
+96,74,Sulawesi Tenggara,2020,81.8
+97,75,Gorontalo,2020,76.6
+98,76,Sulawesi Barat,2020,78.0
+99,81,Maluku,2020,70.1
+100,82,Maluku Utara,2020,76.6
+101,91,Papua Barat,2020,69.3
+102,94,Papua,2020,79.1
+103,11,Aceh,2021,76.5
+104,12,Sumatera Utara,2021,85.5
+105,13,Sumatera Barat,2021,82.7
+106,14,Riau,2021,84.1
+107,15,Jambi,2021,86.4
+108,16,Sumatera Selatan,2021,88.5
+109,17,Bengkulu,2021,89.1
+110,18,Lampung,2021,83.7
+111,19,Kepulauan Bangka Belitung,2021,89.0
+112,21,Kepulauan Riau,2021,81.8
+113,31,DKI Jakarta,2021,86.6
+114,32,Jawa Barat,2021,86.0
+115,33,Jawa Tengah,2021,88.6
+116,34,DI Yogyakarta,2021,95.3
+117,35,Jawa Timur,2021,88.7
+118,36,Banten,2021,85.7
+119,51,Bali,2021,88.2
+120,52,Nusa Tenggara Barat,2021,93.6
+121,53,Nusa Tenggara Timur,2021,73.4
+122,61,Kalimantan Barat,2021,76.7
+123,62,Kalimantan Tengah,2021,82.7
+124,63,Kalimantan Selatan,2021,83.3
+125,64,Kalimantan Timur,2021,83.4
+126,65,Kalimantan Utara,2021,80.6
+127,71,Sulawesi Utara,2021,83.1
+128,72,Sulawesi Tengah,2021,77.2
+129,73,Sulawesi Selatan,2021,79.0
+130,74,Sulawesi Tenggara,2021,80.1
+131,75,Gorontalo,2021,74.3
+132,76,Sulawesi Barat,2021,74.6
+133,81,Maluku,2021,70.7
+134,82,Maluku Utara,2021,74.5
+135,91,Papua Barat,2021,72.3
+136,94,Papua,2021,78.3
+137,11,Aceh,2022,83.8
+138,12,Sumatera Utara,2022,91.6
+139,13,Sumatera Barat,2022,83.8
+140,14,Riau,2022,89.4
+141,15,Jambi,2022,93.4
+142,16,Sumatera Selatan,2022,93.9
+143,17,Bengkulu,2022,88.5
+144,18,Lampung,2022,90.6
+145,19,Kepulauan Bangka Belitung,2022,86.6
+146,21,Kepulauan Riau,2022,89.0
+147,31,DKI Jakarta,2022,89.4
+148,32,Jawa Barat,2022,92.3
+149,33,Jawa Tengah,2022,90.6
+150,34,DI Yogyakarta,2022,96.2
+151,35,Jawa Timur,2022,92.8
+152,36,Banten,2022,93.4
+153,51,Bali,2022,89.7
+154,52,Nusa Tenggara Barat,2022,94.6
+155,53,Nusa Tenggara Timur,2022,75.3
+156,61,Kalimantan Barat,2022,82.5
+157,62,Kalimantan Tengah,2022,88.0
+158,63,Kalimantan Selatan,2022,87.8
+159,64,Kalimantan Timur,2022,75.3
+160,65,Kalimantan Utara,2022,81.5
+161,71,Sulawesi Utara,2022,89.7
+162,72,Sulawesi Tengah,2022,80.6
+163,73,Sulawesi Selatan,2022,84.4
+164,74,Sulawesi Tenggara,2022,80.1
+165,75,Gorontalo,2022,76.8
+166,76,Sulawesi Barat,2022,76.1
+167,81,Maluku,2022,73.7
+168,82,Maluku Utara,2022,80.5
+169,91,Papua Barat,2022,82.3
+170,94,Papua,2022,75.2
+171,11,Aceh,2023,83.4
+172,12,Sumatera Utara,2023,90.8
+173,13,Sumatera Barat,2023,90.5
+174,14,Riau,2023,88.9
+175,15,Jambi,2023,93.1
+176,16,Sumatera Selatan,2023,94.2
+177,17,Bengkulu,2023,89.5
+178,18,Lampung,2023,92.4
+179,19,Kepulauan Bangka Belitung,2023,88.7
+180,21,Kepulauan Riau,2023,89.9
+181,31,DKI Jakarta,2023,92.7
+182,32,Jawa Barat,2023,93.8
+183,33,Jawa Tengah,2023,94.2
+184,34,DI Yogyakarta,2023,96.3
+185,35,Jawa Timur,2023,93.8
+186,36,Banten,2023,93.3
+187,51,Bali,2023,92.2
+188,52,Nusa Tenggara Barat,2023,94.7
+189,53,Nusa Tenggara Timur,2023,74.3
+190,61,Kalimantan Barat,2023,83.2
+191,62,Kalimantan Tengah,2023,88.5
+192,63,Kalimantan Selatan,2023,88.1
+193,64,Kalimantan Timur,2023,87.6
+194,65,Kalimantan Utara,2023,82.9
+195,71,Sulawesi Utara,2023,87.0
+196,72,Sulawesi Tengah,2023,81.2
+197,73,Sulawesi Selatan,2023,86.7
+198,74,Sulawesi Tenggara,2023,81.4
+199,75,Gorontalo,2023,76.1
+200,76,Sulawesi Barat,2023,74.7
+201,81,Maluku,2023,75.9
+202,82,Maluku Utara,2023,77.8
+203,91,Papua Barat,2023,81.2
+204,94,Papua,2023,79.0
+205,11,Aceh,2024,83.3
+206,12,Sumatera Utara,2024,89.2
+207,13,Sumatera Barat,2024,89
+208,14,Riau,2024,88.1
+209,15,Jambi,2024,92.5
+210,16,Sumatera Selatan,2024,93.8
+211,17,Bengkulu,2024,89.8
+212,18,Lampung,2024,91.1
+213,19,Kepulauan Bangka Belitung,2024,90.6
+214,21,Kepulauan Riau,2024,88.8
+215,31,DKI Jakarta,2024,91.3
+216,32,Jawa Barat,2024,93.3
+217,33,Jawa Tengah,2024,93.6
+218,34,DI Yogyakarta,2024,95.7
+219,35,Jawa Timur,2024,93.9
+220,36,Banten,2024,92.2
+221,51,Bali,2024,92
+222,52,Nusa Tenggara Barat,2024,93.3
+223,53,Nusa Tenggara Timur,2024,72.4
+224,61,Kalimantan Barat,2024,86.6
+225,62,Kalimantan Tengah,2024,90.6
+226,63,Kalimantan Selatan,2024,92.3
+227,64,Kalimantan Timur,2024,89.1
+228,65,Kalimantan Utara,2024,82.4
+229,71,Sulawesi Utara,2024,87.6
+230,72,Sulawesi Tengah,2024,85.3
+231,73,Sulawesi Selatan,2024,87.7
+232,74,Sulawesi Tenggara,2024,82.2
+233,75,Gorontalo,2024,76.7
+234,76,Sulawesi Barat,2024,80.3
+235,81,Maluku,2024,76.9
+236,82,Maluku Utara,2024,80.5
+237,92,Papua Barat,2024,77.9
+238,91,Papua,2024,78.3
+239,96,Papua Barat Daya,2024,83.2
+240,94,Papua Tengah,2024,76
+241,95,Papua Pegunungan,2024,68
+242,93,Papua Selatan,2024,83.4
+243,11,Aceh,2025,89.7
+244,12,Sumatera Utara,2025,93.4
+245,13,Sumatera Barat,2025,93.4
+246,14,Riau,2025,92.7
+247,15,Jambi,2025,93.5
+248,16,Sumatera Selatan,2025,95.1
+249,17,Bengkulu,2025,93.1
+250,18,Lampung,2025,93.1
+251,19,Kepulauan Bangka Belitung,2025,92.3
+252,21,Kepulauan Riau,2025,92.5
+253,31,DKI Jakarta,2025,94.7
+254,32,Jawa Barat,2025,95
+255,33,Jawa Tengah,2025,96.9
+256,34,DI Yogyakarta,2025,96.9
+257,35,Jawa Timur,2025,95.8
+258,36,Banten,2025,96
+259,51,Bali,2025,94.3
+260,52,Nusa Tenggara Barat,2025,95.3
+261,53,Nusa Tenggara Timur,2025,79.3
+262,61,Kalimantan Barat,2025,88.8
+263,62,Kalimantan Tengah,2025,92.7
+264,63,Kalimantan Selatan,2025,93.1
+265,64,Kalimantan Timur,2025,90.4
+266,65,Kalimantan Utara,2025,86.2
+267,71,Sulawesi Utara,2025,91.6
+268,72,Sulawesi Tengah,2025,87.5
+269,73,Sulawesi Selatan,2025,92.3
+270,74,Sulawesi Tenggara,2025,87.8
+271,75,Gorontalo,2025,83.2
+272,76,Sulawesi Barat,2025,85.1
+273,81,Maluku,2025,83
+274,82,Maluku Utara,2025,82.4
+275,92,Papua Barat,2025,81.7
+276,91,Papua,2025,79.6
+277,96,Papua Barat Daya,2025,83.4
+278,94,Papua Tengah,2025,78.2
+279,95,Papua Pegunungan,2025,68.1
+280,93,Papua Selatan,2025,84.9

@@ -1,0 +1,88 @@
+﻿province,display_name,producer_commodity,commodity,producer_price,imputed_months,consumer_price,gap_pct
+KALIMANTAN TENGAH,Kalimantan Tengah,Beras Medium Tingkat Penggilingan,Beras Medium,12208.0,0,14398.417,17.942
+SULAWESI UTARA,Sulawesi Utara,Beras Medium Tingkat Penggilingan,Beras Medium,12199.447,11,14329.917,17.464
+RIAU,Riau,Beras Medium Tingkat Penggilingan,Beras Medium,12278.926,11,14148.667,15.227
+SULAWESI TENGAH,Sulawesi Tengah,Beras Medium Tingkat Penggilingan,Beras Medium,12312.167,0,13996.25,13.678
+NUSA TENGGARA TIMUR,Nusa Tenggara Timur,Beras Medium Tingkat Penggilingan,Beras Medium,12218.583,0,13815.667,13.071
+BENGKULU,Bengkulu,Beras Medium Tingkat Penggilingan,Beras Medium,12271.292,11,13522.417,10.196
+KALIMANTAN BARAT,Kalimantan Barat,Beras Medium Tingkat Penggilingan,Beras Medium,13348.167,0,14484.333,8.512
+NUSA TENGGARA BARAT,Nusa Tenggara Barat,Beras Medium Tingkat Penggilingan,Beras Medium,12283.083,0,13266.167,8.004
+GORONTALO,Gorontalo,Beras Medium Tingkat Penggilingan,Beras Medium,12864.833,0,13867.583,7.795
+ACEH,Aceh,Beras Medium Tingkat Penggilingan,Beras Medium,12922.0,0,13912.917,7.668
+KALIMANTAN SELATAN,Kalimantan Selatan,Beras Medium Tingkat Penggilingan,Beras Medium,12175.917,0,13081.417,7.437
+BANTEN,Banten,Beras Medium Tingkat Penggilingan,Beras Medium,12116.417,0,12932.167,6.733
+SULAWESI TENGGARA,Sulawesi Tenggara,Beras Medium Tingkat Penggilingan,Beras Medium,13117.583,0,13973.083,6.522
+SULAWESI SELATAN,Sulawesi Selatan,Beras Medium Tingkat Penggilingan,Beras Medium,12327.0,0,13094.083,6.223
+SUMATERA UTARA,Sumatera Utara,Beras Medium Tingkat Penggilingan,Beras Medium,13416.917,0,14188.417,5.75
+SUMATERA BARAT,Sumatera Barat,Beras Medium Tingkat Penggilingan,Beras Medium,13955.917,0,14740.833,5.624
+BALI,Bali,Beras Medium Tingkat Penggilingan,Beras Medium,13403.75,0,14151.667,5.58
+SULAWESI BARAT,Sulawesi Barat,Beras Medium Tingkat Penggilingan,Beras Medium,13039.334,1,13766.417,5.576
+LAMPUNG,Lampung,Beras Medium Tingkat Penggilingan,Beras Medium,12512.25,0,13156.083,5.146
+JAWA TENGAH,Jawa Tengah,Beras Medium Tingkat Penggilingan,Beras Medium,12625.5,0,13148.75,4.144
+DI YOGYAKARTA,DI Yogyakarta,Beras Medium Tingkat Penggilingan,Beras Medium,12596.667,0,13051.417,3.61
+SUMATERA SELATAN,Sumatera Selatan,Beras Medium Tingkat Penggilingan,Beras Medium,12307.167,0,12657.167,2.844
+JAWA BARAT,Jawa Barat,Beras Medium Tingkat Penggilingan,Beras Medium,12829.167,0,13163.0,2.602
+JAWA TIMUR,Jawa Timur,Beras Medium Tingkat Penggilingan,Beras Medium,12602.583,0,12899.25,2.354
+JAMBI,Jambi,Beras Medium Tingkat Penggilingan,Beras Medium,12951.667,0,13184.667,1.799
+KALIMANTAN TENGAH,Kalimantan Tengah,Beras Premium Tingkat Penggilingan,Beras Premium,13554.101,9,17294.667,27.597
+KALIMANTAN BARAT,Kalimantan Barat,Beras Premium Tingkat Penggilingan,Beras Premium,13791.331,8,17263.25,25.175
+SULAWESI TENGAH,Sulawesi Tengah,Beras Premium Tingkat Penggilingan,Beras Premium,12673.213,4,15796.833,24.647
+NUSA TENGGARA TIMUR,Nusa Tenggara Timur,Beras Premium Tingkat Penggilingan,Beras Premium,12990.952,7,15903.417,22.419
+GORONTALO,Gorontalo,Beras Premium Tingkat Penggilingan,Beras Premium,13186.865,11,15795.713,19.784
+SULAWESI UTARA,Sulawesi Utara,Beras Premium Tingkat Penggilingan,Beras Premium,13471.002,11,15785.583,17.182
+KALIMANTAN SELATAN,Kalimantan Selatan,Beras Premium Tingkat Penggilingan,Beras Premium,14333.083,0,16340.417,14.005
+NUSA TENGGARA BARAT,Nusa Tenggara Barat,Beras Premium Tingkat Penggilingan,Beras Premium,13423.417,0,15143.167,12.812
+BANTEN,Banten,Beras Premium Tingkat Penggilingan,Beras Premium,13241.0,0,14874.333,12.335
+BALI,Bali,Beras Premium Tingkat Penggilingan,Beras Premium,14212.583,0,15827.583,11.363
+SULAWESI TENGGARA,Sulawesi Tenggara,Beras Premium Tingkat Penggilingan,Beras Premium,13872.583,0,15315.583,10.402
+SUMATERA BARAT,Sumatera Barat,Beras Premium Tingkat Penggilingan,Beras Premium,15213.833,0,16728.333,9.955
+ACEH,Aceh,Beras Premium Tingkat Penggilingan,Beras Premium,13856.083,0,15200.25,9.701
+SUMATERA UTARA,Sumatera Utara,Beras Premium Tingkat Penggilingan,Beras Premium,14420.333,0,15739.667,9.149
+LAMPUNG,Lampung,Beras Premium Tingkat Penggilingan,Beras Premium,13564.75,0,14700.417,8.372
+SUMATERA SELATAN,Sumatera Selatan,Beras Premium Tingkat Penggilingan,Beras Premium,13457.684,7,14557.75,8.174
+SULAWESI SELATAN,Sulawesi Selatan,Beras Premium Tingkat Penggilingan,Beras Premium,13728.917,0,14791.25,7.738
+JAMBI,Jambi,Beras Premium Tingkat Penggilingan,Beras Premium,14198.667,0,15256.333,7.449
+JAWA BARAT,Jawa Barat,Beras Premium Tingkat Penggilingan,Beras Premium,13873.333,0,14797.583,6.662
+SULAWESI BARAT,Sulawesi Barat,Beras Premium Tingkat Penggilingan,Beras Premium,14235.644,1,15166.333,6.538
+JAWA TENGAH,Jawa Tengah,Beras Premium Tingkat Penggilingan,Beras Premium,13995.0,0,14813.333,5.847
+JAWA TIMUR,Jawa Timur,Beras Premium Tingkat Penggilingan,Beras Premium,14102.917,0,14825.917,5.127
+DI YOGYAKARTA,DI Yogyakarta,Beras Premium Tingkat Penggilingan,Beras Premium,13740.917,0,14350.667,4.437
+JAWA TENGAH,Jawa Tengah,Ayam Ras Pedaging,Daging Ayam Ras,19731.25,0,35646.667,80.661
+KALIMANTAN BARAT,Kalimantan Barat,Ayam Ras Pedaging,Daging Ayam Ras,23327.833,0,41723.25,78.856
+BALI,Bali,Ayam Ras Pedaging,Daging Ayam Ras,22267.5,0,39451.167,77.169
+BANTEN,Banten,Ayam Ras Pedaging,Daging Ayam Ras,20590.75,0,36469.333,77.115
+SUMATERA SELATAN,Sumatera Selatan,Ayam Ras Pedaging,Daging Ayam Ras,19651.917,0,34176.0,73.907
+KALIMANTAN TENGAH,Kalimantan Tengah,Ayam Ras Pedaging,Daging Ayam Ras,23641.52,11,40362.583,70.728
+JAWA BARAT,Jawa Barat,Ayam Ras Pedaging,Daging Ayam Ras,21596.417,0,36439.5,68.729
+NUSA TENGGARA BARAT,Nusa Tenggara Barat,Ayam Ras Pedaging,Daging Ayam Ras,23640.521,10,39075.167,65.289
+JAWA TIMUR,Jawa Timur,Ayam Ras Pedaging,Daging Ayam Ras,21104.667,0,34059.5,61.384
+RIAU,Riau,Ayam Ras Pedaging,Daging Ayam Ras,21946.417,0,34537.917,57.374
+LAMPUNG,Lampung,Ayam Ras Pedaging,Daging Ayam Ras,22584.667,0,35272.083,56.177
+SULAWESI UTARA,Sulawesi Utara,Ayam Ras Pedaging,Daging Ayam Ras,24322.45,11,36534.417,50.209
+SUMATERA BARAT,Sumatera Barat,Ayam Ras Pedaging,Daging Ayam Ras,24065.75,0,36111.917,50.055
+NUSA TENGGARA TIMUR,Nusa Tenggara Timur,Ayam Ras Pedaging,Daging Ayam Ras,29803.968,9,44234.167,48.417
+JAMBI,Jambi,Ayam Ras Pedaging,Daging Ayam Ras,24426.192,10,35739.083,46.315
+SUMATERA UTARA,Sumatera Utara,Ayam Ras Pedaging,Daging Ayam Ras,23581.833,0,34372.583,45.759
+KALIMANTAN SELATAN,Kalimantan Selatan,Ayam Ras Pedaging,Daging Ayam Ras,23724.833,0,33744.667,42.234
+SULAWESI BARAT,Sulawesi Barat,Ayam Ras Pedaging,Daging Ayam Ras,23471.6,11,32113.917,36.82
+SULAWESI SELATAN,Sulawesi Selatan,Ayam Ras Pedaging,Daging Ayam Ras,23311.917,0,28985.333,24.337
+GORONTALO,Gorontalo,Telur Ayam Ras,Telur Ayam Ras,24457.198,11,32669.25,33.577
+NUSA TENGGARA BARAT,Nusa Tenggara Barat,Telur Ayam Ras,Telur Ayam Ras,23361.642,11,31051.5,32.917
+JAMBI,Jambi,Telur Ayam Ras,Telur Ayam Ras,23127.917,0,27958.667,20.887
+SUMATERA BARAT,Sumatera Barat,Telur Ayam Ras,Telur Ayam Ras,25006.75,0,29298.583,17.163
+RIAU,Riau,Telur Ayam Ras,Telur Ayam Ras,24233.617,10,28392.5,17.162
+SUMATERA UTARA,Sumatera Utara,Telur Ayam Ras,Telur Ayam Ras,24699.25,0,28684.75,16.136
+BENGKULU,Bengkulu,Telur Ayam Ras,Telur Ayam Ras,24347.506,11,28080.833,15.334
+NUSA TENGGARA TIMUR,Nusa Tenggara Timur,Telur Ayam Ras,Telur Ayam Ras,28034.737,11,32238.75,14.996
+BALI,Bali,Telur Ayam Ras,Telur Ayam Ras,23939.5,0,27461.0,14.71
+KALIMANTAN BARAT,Kalimantan Barat,Telur Ayam Ras,Telur Ayam Ras,28280.583,0,32417.083,14.627
+SUMATERA SELATAN,Sumatera Selatan,Telur Ayam Ras,Telur Ayam Ras,24265.0,0,27746.0,14.346
+BANTEN,Banten,Telur Ayam Ras,Telur Ayam Ras,25121.417,0,28280.667,12.576
+JAWA BARAT,Jawa Barat,Telur Ayam Ras,Telur Ayam Ras,25483.417,0,28629.083,12.344
+JAWA TIMUR,Jawa Timur,Telur Ayam Ras,Telur Ayam Ras,24577.083,0,27212.667,10.724
+DI YOGYAKARTA,DI Yogyakarta,Telur Ayam Ras,Telur Ayam Ras,25116.0,0,27698.167,10.281
+KALIMANTAN SELATAN,Kalimantan Selatan,Telur Ayam Ras,Telur Ayam Ras,27434.083,0,30165.917,9.958
+JAWA TENGAH,Jawa Tengah,Telur Ayam Ras,Telur Ayam Ras,25223.0,0,27588.75,9.379
+LAMPUNG,Lampung,Telur Ayam Ras,Telur Ayam Ras,26071.667,0,28314.417,8.602
+SULAWESI UTARA,Sulawesi Utara,Telur Ayam Ras,Telur Ayam Ras,29338.583,0,31830.583,8.494
+SULAWESI SELATAN,Sulawesi Selatan,Telur Ayam Ras,Telur Ayam Ras,24893.917,0,26847.167,7.846

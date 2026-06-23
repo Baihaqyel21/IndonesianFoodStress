@@ -1,0 +1,88 @@
+{
+  "consoleErrors": [],
+  "pageErrors": [],
+  "checks": {
+    "title": "Tekanan pangan\nterlihat lebih jelas\nketika datanya bercerita.",
+    "heroImageLoaded": true,
+    "desktop": {
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "overlappingButtons": false
+    },
+    "provincePanel": "Papua Pegunungan",
+    "signal_Validasi dan SKPG": true,
+    "signal_Rantai pasok": true,
+    "signal_Profil pangan": true,
+    "commodityChanged": true,
+    "export": {
+      "suggestedFilename": "Indonesian-Food-Stress-Overview-2025-2026-06-23.png",
+      "bytes": 1667668
+    },
+    "mobileLanding": {
+      "width": 390,
+      "viewportWidth": 390,
+      "imageLoaded": true
+    },
+    "mobileSignals": {
+      "width": 390,
+      "viewportWidth": 390,
+      "tabsVisible": true
+    }
+  },
+  "tabs": {
+    "Peta": {
+      "visible": true,
+      "canvases": 0,
+      "overflow": {
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "overlappingButtons": false
+      }
+    },
+    "Indeks": {
+      "visible": true,
+      "canvases": 1,
+      "overflow": {
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "overlappingButtons": false
+      }
+    },
+    "Sinyal": {
+      "visible": true,
+      "canvases": 2,
+      "overflow": {
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "overlappingButtons": false
+      }
+    },
+    "Harga": {
+      "visible": true,
+      "canvases": 2,
+      "overflow": {
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "overlappingButtons": false
+      }
+    },
+    "Forecast": {
+      "visible": true,
+      "canvases": 1,
+      "overflow": {
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "overlappingButtons": false
+      }
+    },
+    "Metodologi": {
+      "visible": true,
+      "canvases": 1,
+      "overflow": {
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "overlappingButtons": false
+      }
+    }
+  }
+}
