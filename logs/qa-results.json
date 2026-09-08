@@ -15,13 +15,12 @@
     "signal_Profil pangan": true,
     "commodityChanged": true,
     "export": {
-      "suggestedFilename": "Indonesian-Food-Stress-Overview-2025-2026-06-23.png",
-      "bytes": 1667668
+      "suggestedFilename": "Indonesian-Food-Stress-Overview-2025-2026-09-08.png",
+      "bytes": 1667382
     },
     "mobileLanding": {
       "width": 390,
-      "viewportWidth": 390,
-      "imageLoaded": true
+      "viewportWidth": 390
     },
     "mobileSignals": {
       "width": 390,

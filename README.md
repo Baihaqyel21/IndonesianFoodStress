@@ -2,6 +2,23 @@
 
 Indonesian Food Stress adalah aplikasi analitis untuk membaca tekanan pangan di 38 provinsi Indonesia. Aplikasi tidak menggantikan Indeks Ketahanan Pangan. IKP, SKPG, PoU, dan PPH digunakan sebagai pembanding eksternal, sedangkan skor utama dibentuk dari empat pilar yang tidak saling menghitung ulang.
 
+## Ringkasan produk
+
+- Dashboard React interaktif untuk 38 provinsi.
+- Pipeline Python untuk harmonisasi data, validasi, clustering, PCA, dan forecast.
+- Quality gates eksplisit agar hasil yang tidak memenuhi ambang tidak dipublikasikan.
+- Benchmark eksternal untuk menguji arah hubungan indeks.
+
+## Arsitektur
+
+```mermaid
+flowchart LR
+    R[Official raw datasets] --> P[Python data pipeline]
+    P --> Q[Quality gates]
+    Q --> J[Versioned JSON/CSV outputs]
+    J --> V[React + ECharts dashboard]
+```
+
 ## Menjalankan aplikasi
 
 ```bash
@@ -84,3 +101,18 @@ Hasil pipeline terakhir:
 - `signals.json`
 
 Indonesian Food Stress merupakan indeks analitis akademik dan bukan indeks resmi pemerintah.
+
+## Keterbatasan
+
+- Kualitas hasil mengikuti kelengkapan dan keterbandingan sumber resmi.
+- Korelasi benchmark tidak membuktikan hubungan sebab-akibat.
+- Forecast hanya ditampilkan untuk seri yang melewati quality gate proyek.
+- Skor ini adalah alat eksplorasi, bukan penetapan status resmi suatu provinsi.
+
+## Nilai portfolio
+
+Proyek ini memperlihatkan kemampuan membangun data product dari ingestion dan quality assurance hingga pemodelan, geospatial analytics, serta komunikasi insight melalui antarmuka web.
+
+## Lisensi dan sumber data
+
+Kode belum diterbitkan dengan lisensi open-source. Data tetap tunduk pada ketentuan masing-masing penyedia resmi.
